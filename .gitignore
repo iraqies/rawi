@@ -1,0 +1,18 @@
+# Gradle
+.gradle/
+build/
+app/build/
+local.properties
+captures/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.DS_Store
+
+# Signing material - never commit a keystore
+*.keystore
+*.jks
+
+# Speech model is fetched by CI, not committed (42 MB)
+app/src/main/assets/model-fr.zip

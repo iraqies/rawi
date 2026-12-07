@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none" role="img" aria-label="Rawi - on-device transcription and translation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A1233"/>
+      <stop offset="1" stop-color="#0E0E13"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9C82FF"/>
+      <stop offset="0.55" stop-color="#E0578F"/>
+      <stop offset="1" stop-color="#3EE0C6"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientTransform="translate(180 -40) rotate(50) scale(430)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B3DE0" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#5B3DE0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientTransform="translate(1130 330) rotate(-128) scale(380)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B90063" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#B90063" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#glowA)"/>
+  <rect width="1280" height="320" fill="url(#glowB)"/>
+  <rect x="8.4" y="244.0" width="6" height="12.0" rx="3" fill="url(#wave)" opacity="0.25"/>
+  <rect x="31.3" y="241.4" width="6" height="17.1" rx="3" fill="url(#wave)" opacity="0.28"/>
+  <rect x="54.1" y="239.0" width="6" height="21.9" rx="3" fill="url(#wave)" opacity="0.32"/>
+  <rect x="77.0" y="239.0" width="6" height="22.0" rx="3" fill="url(#wave)" opacity="0.35"/>
+  <rect x="99.9" y="242.5" width="6" height="14.9" rx="3" fill="url(#wave)" opacity="0.39"/>
+  <rect x="122.7" y="238.9" width="6" height="22.3" rx="3" fill="url(#wave)" opacity="0.42"/>
+  <rect x="145.6" y="231.4" width="6" height="37.3" rx="3" fill="url(#wave)" opacity="0.45"/>
+  <rect x="168.4" y="226.1" width="6" height="47.7" rx="3" fill="url(#wave)" opacity="0.48"/>
+  <rect x="191.3" y="226.1" width="6" height="47.9" rx="3" fill="url(#wave)" opacity="0.51"/>
+  <rect x="214.1" y="232.5" width="6" height="35.0" rx="3" fill="url(#wave)" opacity="0.55"/>
+  <rect x="237.0" y="243.6" width="6" height="12.8" rx="3" fill="url(#wave)" opacity="0.57"/>
+  <rect x="259.9" y="229.5" width="6" height="41.0" rx="3" fill="url(#wave)" opacity="0.60"/>
+  <rect x="282.7" y="217.8" width="6" height="64.3" rx="3" fill="url(#wave)" opacity="0.63"/>
+  <rect x="305.6" y="213.0" width="6" height="73.9" rx="3" fill="url(#wave)" opacity="0.66"/>
+  <rect x="328.4" y="217.7" width="6" height="64.7" rx="3" fill="url(#wave)" opacity="0.68"/>
+  <rect x="351.3" y="231.3" width="6" height="37.5" rx="3" fill="url(#wave)" opacity="0.70"/>
+  <rect x="374.1" y="237.6" width="6" height="24.7" rx="3" fill="url(#wave)" opacity="0.73"/>
+  <rect x="397.0" y="218.8" width="6" height="62.4" rx="3" fill="url(#wave)" opacity="0.75"/>
+  <rect x="419.9" y="206.3" width="6" height="87.4" rx="3" fill="url(#wave)" opacity="0.76"/>
+  <rect x="442.7" y="204.6" width="6" height="90.7" rx="3" fill="url(#wave)" opacity="0.78"/>
+  <rect x="465.6" y="215.0" width="6" height="70.0" rx="3" fill="url(#wave)" opacity="0.80"/>
+  <rect x="488.4" y="234.8" width="6" height="30.4" rx="3" fill="url(#wave)" opacity="0.81"/>
+  <rect x="511.3" y="229.7" width="6" height="40.7" rx="3" fill="url(#wave)" opacity="0.82"/>
+  <rect x="534.1" y="209.6" width="6" height="80.8" rx="3" fill="url(#wave)" opacity="0.83"/>
+  <rect x="557.0" y="199.3" width="6" height="101.3" rx="3" fill="url(#wave)" opacity="0.84"/>
+  <rect x="579.9" y="202.3" width="6" height="95.4" rx="3" fill="url(#wave)" opacity="0.84"/>
+  <rect x="602.7" y="217.8" width="6" height="64.4" rx="3" fill="url(#wave)" opacity="0.85"/>
+  <rect x="625.6" y="241.3" width="6" height="17.3" rx="3" fill="url(#wave)" opacity="0.85"/>
+  <rect x="648.4" y="222.3" width="6" height="55.4" rx="3" fill="url(#wave)" opacity="0.85"/>
+  <rect x="671.3" y="204.4" width="6" height="91.1" rx="3" fill="url(#wave)" opacity="0.85"/>
+  <rect x="694.1" y="198.5" width="6" height="103.0" rx="3" fill="url(#wave)" opacity="0.84"/>
+  <rect x="717.0" y="206.1" width="6" height="87.9" rx="3" fill="url(#wave)" opacity="0.84"/>
+  <rect x="739.9" y="224.7" width="6" height="50.7" rx="3" fill="url(#wave)" opacity="0.83"/>
+  <rect x="762.7" y="239.6" width="6" height="20.8" rx="3" fill="url(#wave)" opacity="0.82"/>
+  <rect x="785.6" y="218.0" width="6" height="63.9" rx="3" fill="url(#wave)" opacity="0.81"/>
+  <rect x="808.4" y="205.0" width="6" height="90.0" rx="3" fill="url(#wave)" opacity="0.80"/>
+  <rect x="831.3" y="204.0" width="6" height="92.1" rx="3" fill="url(#wave)" opacity="0.78"/>
+  <rect x="854.1" y="214.6" width="6" height="70.7" rx="3" fill="url(#wave)" opacity="0.76"/>
+  <rect x="877.0" y="233.1" width="6" height="33.8" rx="3" fill="url(#wave)" opacity="0.75"/>
+  <rect x="899.9" y="234.7" width="6" height="30.6" rx="3" fill="url(#wave)" opacity="0.73"/>
+  <rect x="922.7" y="218.8" width="6" height="62.3" rx="3" fill="url(#wave)" opacity="0.70"/>
+  <rect x="945.6" y="211.8" width="6" height="76.5" rx="3" fill="url(#wave)" opacity="0.68"/>
+  <rect x="968.4" y="214.7" width="6" height="70.7" rx="3" fill="url(#wave)" opacity="0.66"/>
+  <rect x="991.3" y="225.6" width="6" height="48.7" rx="3" fill="url(#wave)" opacity="0.63"/>
+  <rect x="1014.1" y="240.4" width="6" height="19.2" rx="3" fill="url(#wave)" opacity="0.60"/>
+  <rect x="1037.0" y="233.9" width="6" height="32.2" rx="3" fill="url(#wave)" opacity="0.57"/>
+  <rect x="1059.9" y="225.4" width="6" height="49.2" rx="3" fill="url(#wave)" opacity="0.55"/>
+  <rect x="1082.7" y="223.7" width="6" height="52.5" rx="3" fill="url(#wave)" opacity="0.51"/>
+  <rect x="1105.6" y="228.3" width="6" height="43.5" rx="3" fill="url(#wave)" opacity="0.48"/>
+  <rect x="1128.4" y="236.3" width="6" height="27.5" rx="3" fill="url(#wave)" opacity="0.45"/>
+  <rect x="1151.3" y="243.7" width="6" height="12.7" rx="3" fill="url(#wave)" opacity="0.42"/>
+  <rect x="1174.1" y="238.3" width="6" height="23.3" rx="3" fill="url(#wave)" opacity="0.39"/>
+  <rect x="1197.0" y="236.9" width="6" height="26.2" rx="3" fill="url(#wave)" opacity="0.35"/>
+  <rect x="1219.9" y="238.8" width="6" height="22.4" rx="3" fill="url(#wave)" opacity="0.32"/>
+  <rect x="1242.7" y="241.9" width="6" height="16.2" rx="3" fill="url(#wave)" opacity="0.28"/>
+  <rect x="1265.6" y="244.0" width="6" height="12.0" rx="3" fill="url(#wave)" opacity="0.25"/>
+  <text x="64" y="128" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="88" font-weight="800" fill="#FFFFFF" letter-spacing="-2">Rawi</text>
+  <text x="318" y="126" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="600" fill="#C9B9FF">راوي</text>
+  <text x="66" y="178" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="23" fill="#B8B3C7">Transcribe French video · translate to Arabic · 100% on-device</text>
+  <text x="66" y="292" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="17" fill="#8A8798" letter-spacing="3">ANDROID · MATERIAL 3 EXPRESSIVE · KOTLIN</text>
+</svg>
