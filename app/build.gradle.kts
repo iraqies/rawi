@@ -111,7 +111,7 @@ dependencies {
 
     // On-device speech recognition (Kaldi) and the JNA bridge it needs.
     implementation("com.alphacephei:vosk-android:0.3.75@aar")
-    implementation("net.java.dev.jna:jna:5.13.0@aar")
+    implementation("net.java.dev.jna:jna:5.19.1@aar")
 
     // On-device translation (French -> Arabic).
     implementation("com.google.mlkit:translate:17.0.3")

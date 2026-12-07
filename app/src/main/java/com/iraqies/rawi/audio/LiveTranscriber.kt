@@ -55,10 +55,8 @@ class LiveTranscriber(private val vosk: VoskEngine) {
             val buffer = ShortArray(SAMPLE_COUNT)
             while (!stopRequested.get() && currentCoroutineContext().isActive) {
                 val read = record.read(buffer, 0, buffer.size)
-                if (read <= 0) {
-                    if (read == AudioRecord.ERROR_INVALID_OPERATION || read == AudioRecord.ERROR_BAD_VALUE) break
-                    continue
-                }
+                if (read < 0) break
+                if (read == 0) continue
                 var sum = 0.0
                 for (index in 0 until read) {
                     val sample = buffer[index].toDouble()
