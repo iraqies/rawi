@@ -26,7 +26,7 @@ Rawi turns a French video (or any audio file, or the microphone) into a timestam
 | 🌍 **On-device translation** | French → Arabic (or English) with ML Kit. The language model downloads once, then works offline. |
 | 💾 **Saved library** | Every transcription is stored in a local database with search, per-segment timestamps and swipe-to-delete with undo. |
 | 📤 **Export & share** | Share a clean `.txt` (original + translation) to any app, or copy it to the clipboard. |
-| 🎨 **Material 3 Expressive** | Expressive theme and motion, dynamic color, animated waveforms, springy transitions, wavy progress. |
+| 🎨 **Material 3, Expressive style** | Vivid theme and motion, dynamic color, animated waveforms, springy transitions, wavy progress. |
 
 ## Screens
 
@@ -50,7 +50,7 @@ Rawi turns a French video (or any audio file, or the microphone) into a timestam
 - **Speech recognition:** Vosk (`vosk-android`) with the small French model, bundled in the APK and unpacked on first launch.
 - **Translation:** ML Kit on-device translation, so nothing ever leaves the device.
 - **Background work:** WorkManager with a foreground notification, so a long video keeps transcribing while you do something else.
-- **UI:** Kotlin + Jetpack Compose with Material 3 Expressive (`MaterialExpressiveTheme`, `MotionScheme.expressive()`), Navigation Compose, Room, DataStore.
+- **UI:** Kotlin + Jetpack Compose with Material 3 in the Expressive design language (bold shapes, springy motion, wavy progress indicators), Navigation Compose, Room, DataStore.
 
 ## Install
 

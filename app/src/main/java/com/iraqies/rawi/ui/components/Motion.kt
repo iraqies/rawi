@@ -10,6 +10,8 @@ import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -19,7 +21,10 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import kotlin.math.PI
 import kotlin.math.abs
@@ -165,5 +170,58 @@ fun GlowBackground(
             radius = radius * 0.9f,
             center = center2,
         )
+    }
+}
+
+/**
+ * Material 3 Expressive style wavy progress: a travelling sine wave whose
+ * wave amplitude grows with the progress value.
+ */
+@Composable
+fun WavyProgressIndicator(
+    progress: Float,
+    modifier: Modifier = Modifier,
+    color: Color = MaterialTheme.colorScheme.primary,
+    trackColor: Color = MaterialTheme.colorScheme.surfaceContainerHighest,
+    amplitude: Dp = 3.dp,
+    wavelength: Dp = 22.dp,
+) {
+    val animated by animateFloatAsState(
+        targetValue = progress.coerceIn(0f, 1f),
+        animationSpec = tween(450),
+        label = "wavyProgress",
+    )
+    val transition = rememberInfiniteTransition(label = "wavy")
+    val phase by transition.animateFloat(
+        initialValue = 0f,
+        targetValue = (2 * PI).toFloat(),
+        animationSpec = infiniteRepeatable(tween(1300, easing = LinearEasing), RepeatMode.Restart),
+        label = "wavyPhase",
+    )
+
+    Canvas(modifier.fillMaxWidth().height(20.dp)) {
+        val amplitudePx = amplitude.toPx()
+        val wavelengthPx = wavelength.toPx()
+        val centerY = size.height / 2f
+        val stroke = Stroke(width = 3.dp.toPx(), cap = StrokeCap.Round)
+
+        fun wavePath(fraction: Float, height: Float, phaseOffset: Float): Path {
+            val path = Path()
+            val endX = size.width * fraction
+            path.moveTo(0f, centerY)
+            var x = 0f
+            while (x < endX) {
+                val y = centerY + sin((x / wavelengthPx) * 2 * PI.toFloat() + phaseOffset) * height
+                path.lineTo(x, y)
+                x += 2f
+            }
+            path.lineTo(endX, centerY + sin((endX / wavelengthPx) * 2 * PI.toFloat() + phaseOffset) * height)
+            return path
+        }
+
+        drawPath(wavePath(1f, amplitudePx * 0.55f, phase), trackColor, style = stroke)
+        if (animated > 0f) {
+            drawPath(wavePath(animated, amplitudePx, phase + PI.toFloat()), color, style = stroke)
+        }
     }
 }

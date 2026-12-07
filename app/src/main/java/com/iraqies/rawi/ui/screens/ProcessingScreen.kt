@@ -23,9 +23,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.GraphicEq
 import androidx.compose.material.icons.rounded.Stop
 import androidx.compose.material3.Button
-import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
-import androidx.compose.material3.LinearWavyProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
@@ -51,6 +49,7 @@ import androidx.work.WorkManager
 import com.iraqies.rawi.AppContainer
 import com.iraqies.rawi.ui.components.GlowBackground
 import com.iraqies.rawi.ui.components.PulsingRings
+import com.iraqies.rawi.ui.components.WavyProgressIndicator
 import com.iraqies.rawi.work.TranscriptionWorker
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -58,7 +57,6 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import java.util.UUID
 
-@OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @Composable
 fun ProcessingScreen(
     container: AppContainer,
@@ -121,9 +119,10 @@ fun ProcessingScreen(
 
             Spacer(Modifier.height(20.dp))
 
-            if (state.error != null) {
+            val error = state.error
+            if (error != null) {
                 Text(
-                    state.error!!,
+                    error,
                     color = MaterialTheme.colorScheme.error,
                     style = MaterialTheme.typography.bodyMedium,
                     textAlign = TextAlign.Center,
@@ -131,8 +130,8 @@ fun ProcessingScreen(
                 Spacer(Modifier.height(20.dp))
                 Button(onClick = onCancel) { Text("Go back") }
             } else {
-                LinearWavyProgressIndicator(
-                    progress = { state.progress / 100f },
+                WavyProgressIndicator(
+                    progress = state.progress / 100f,
                     modifier = Modifier.fillMaxWidth(),
                 )
                 Spacer(Modifier.height(10.dp))

@@ -28,7 +28,7 @@ class TranslationManager(context: Context) {
         texts: List<String>,
         source: String,
         target: String,
-        onProgress: (done: Int) -> Unit = {},
+        onProgress: suspend (done: Int) -> Unit = {},
     ): List<String?> = withContext(Dispatchers.IO) {
         if (texts.isEmpty()) return@withContext emptyList()
         val client = client(source, target)

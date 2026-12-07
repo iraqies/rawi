@@ -14,9 +14,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.GraphicEq
 import androidx.compose.material3.Button
-import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
-import androidx.compose.material3.LinearWavyProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -36,12 +34,12 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.iraqies.rawi.audio.ModelInstaller
 import com.iraqies.rawi.ui.components.GlowBackground
+import com.iraqies.rawi.ui.components.WavyProgressIndicator
 
 /**
  * First-run gate: unpacks the bundled French speech model (once) with a
  * little progress show before the app opens.
  */
-@OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @Composable
 fun SetupScreen(onReady: () -> Unit) {
     val context = LocalContext.current
@@ -96,8 +94,8 @@ fun SetupScreen(onReady: () -> Unit) {
             if (error != null) {
                 Button(onClick = { attempt++ }) { Text("Try again") }
             } else {
-                LinearWavyProgressIndicator(
-                    progress = { progress },
+                WavyProgressIndicator(
+                    progress = progress,
                     modifier = Modifier.fillMaxWidth(0.7f),
                 )
                 Spacer(Modifier.height(8.dp))
