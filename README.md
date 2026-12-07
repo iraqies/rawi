@@ -54,7 +54,7 @@ Rawi turns a French video (or any audio file, or the microphone) into a timestam
 
 ## Install
 
-Grab the APK from the [latest release](https://github.com/iraqies/rawi/releases/latest) and open it on an Android phone (Android 8.0+). You may need to allow installing apps from your browser or file manager the first time.
+Grab the APK from the [latest release](https://github.com/iraqies/rawi/releases/latest) and open it on an Android phone (Android 8.0+, arm64 or armv7). You may need to allow installing apps from your browser or file manager the first time.
 
 Everything is built and signed by GitHub Actions - no local toolchain needed.
 
@@ -81,7 +81,7 @@ app/src/main/java/com/iraqies/rawi/
 ├── data/         # Room database, repositories, DataStore settings
 ├── translate/    # ML Kit translation wrapper
 ├── work/         # WorkManager workers (transcription + translation)
-├── ui/           # Compose screens, components and the Material 3 Expressive theme
+├── ui/           # Compose screens, components and the Expressive-style Material 3 theme
 └── util/         # formatting, sharing
 ```
 
