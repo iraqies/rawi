@@ -39,9 +39,9 @@ class SegmentMergerTest {
     @Test
     fun `splits when the segment has too many characters`() {
         val merger = SegmentMerger(maxChars = 10)
-        assertNull(merger.add(utterance(0, 500, "123456")))
+        assertNull(merger.add(utterance(0, 500, "123456789012")))
         val completed = merger.add(utterance(600, 900, "789012"))
-        assertEquals("123456", completed?.text)
+        assertEquals("123456789012", completed?.text)
     }
 
     @Test

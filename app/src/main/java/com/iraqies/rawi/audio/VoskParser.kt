@@ -1,6 +1,7 @@
 package com.iraqies.rawi.audio
 
 import org.json.JSONObject
+import kotlin.math.roundToLong
 
 data class Word(
     val word: String,
@@ -33,8 +34,8 @@ object VoskParser {
                     val word = array.getJSONObject(index)
                     Word(
                         word = word.optString("word"),
-                        startMs = (word.optDouble("start", 0.0) * 1000).toLong(),
-                        endMs = (word.optDouble("end", 0.0) * 1000).toLong(),
+                        startMs = (word.optDouble("start", 0.0) * 1000).roundToLong(),
+                        endMs = (word.optDouble("end", 0.0) * 1000).roundToLong(),
                         confidence = word.optDouble("conf", 0.0),
                     )
                 }
