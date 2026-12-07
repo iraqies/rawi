@@ -65,6 +65,20 @@ jobs:
           RAWI_VERSION_CODE: ${{ github.run_number }}
         run: gradle assembleRelease --stacktrace
 
+      - name: Verify R8 kept the native speech bridge
+        run: |
+          mkdir -p apkcheck
+          cd apkcheck
+          unzip -o -q ../app/build/outputs/apk/release/app-release.apk 'classes*.dex'
+          for cls in "Lorg/vosk/LibVosk;" "Lorg/vosk/Model;" "Lorg/vosk/Recognizer;" "Lcom/sun/jna/Native;"; do
+            if ! grep -a -q -- "$cls" *.dex; then
+              echo "::error::R8 removed $cls - the speech engine would crash at runtime"
+              exit 1
+            fi
+          done
+          echo "Speech bridge classes all present."
+          ls -la ../app/build/outputs/apk/release/
+
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:

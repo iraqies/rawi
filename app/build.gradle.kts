@@ -18,6 +18,10 @@ android {
         versionCode = System.getenv("RAWI_VERSION_CODE")?.toIntOrNull() ?: 1
         versionName = System.getenv("RAWI_VERSION_NAME")?.removePrefix("v") ?: "1.0.0"
         vectorDrawables { useSupportLibrary = true }
+        ndk {
+            // Phones only - keeps the APK (which bundles the speech model) smaller.
+            abiFilters += listOf("arm64-v8a", "armeabi-v7a")
+        }
     }
 
     signingConfigs {
@@ -33,7 +37,8 @@ android {
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            isMinifyEnabled = true
+            isShrinkResources = false
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
         }
